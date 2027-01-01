@@ -2,7 +2,7 @@
 
 This page is about mathematics done in free time using AI agents and LLMs (a combination of Anthropic and OpenAI models via Research compute grants). Most of those findings were arrived at while working on other engineering problems (my main area) that also transfer to some math problems. I share some of these results in this repo. Please keep in mind that I am not actively pursuing these problems, but others might benefit from them (hopefully!). The results are checked by LEAN, programs or a proof assistant. Please feel free to reach out!
 
-> Status: private draft. The wording of this page is not final.
+> Status: the wording of this page is not final.
 
 ## Problems
 

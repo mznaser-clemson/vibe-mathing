@@ -13,8 +13,8 @@ folder holds the certificates and programs behind three bounds, which give
 
 It does not decide whether the Weaire–Phelan foam is optimal.
 
-> Status: working folder. The manuscript is not included yet, and the wording of this
-> page is a draft.
+> Preprint (1 January 2027): [`paper/Kelvin_preprint_2027-01-01.pdf`](paper/Kelvin_preprint_2027-01-01.pdf).
+> Its Appendix (Section S5) lists the files of this folder and the commands that repeat each check.
 
 ## Results and how each is checked
 
@@ -53,7 +53,8 @@ of the method. The proofs of the theorems do not use them.
 
 ## Files
 
-`SHA256SUMS.txt` lists the SHA-256 of the 40 files in the folders. To compare:
+`SHA256SUMS.txt` lists the SHA-256 of the 40 files in the folders. The preprint in `paper/` is
+not in this list. To compare:
 
 ```text
 sha256sum -c SHA256SUMS.txt
@@ -62,8 +63,10 @@ sha256sum -c SHA256SUMS.txt
 ## How this was made
 
 The programs, the certificates and the Lean files were written with AI models (Claude and GPT)
-under the author's direction. The manuscript will describe their roles.
+under the author's direction. The preprint describes their roles in its Declaration of
+generative AI use.
 
 ## License
 
-The files are released under the Apache License 2.0. See [`LICENSE`](../LICENSE).
+The files are released under the Apache License 2.0. See [`LICENSE`](../LICENSE). The preprint in
+`paper/` is not covered by this license, and its copyright stays with the author.
