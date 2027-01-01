@@ -1,0 +1,11 @@
+$ lake env lean --run Dump.lean ../mesh/wp-mesh-5.json DUMP
+wrote 422481 records
+$ python -B compare_decoding.py ../mesh/wp-mesh-5.json DUMP
+EQUAL: Lean and Python read the same mesh, 422481 records
+exit code 0
+
+Control: the same comparison after one digit of record 100000 of DUMP was changed.
+DIFFERENT at record 100000
+ python: V 817311402452166821136 780356764910475337104 798953797723147673904
+ lean:   V 817311402452166821136 780356764910475337104 798953797723147673901
+exit code 1

@@ -1,0 +1,8 @@
+$ lake build   (Lean 4.19.0, clean build)
+✔ [2/8] Built Kelvin.Mesh.Defs
+✔ [3/8] Built Kelvin.Mesh.Check
+✔ [4/8] Built Kelvin.Mesh.Json
+✔ [5/8] Built Kelvin.Mesh.WeairePhelan
+✔ [6/8] Built Kelvin.Mesh.Controls
+✔ [7/8] Built Kelvin
+Build completed successfully.

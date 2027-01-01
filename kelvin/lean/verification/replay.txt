@@ -1,0 +1,21 @@
+$ lake env lean --run Replay.lean ../mesh/wp-mesh-5.json 5.2883414
+139848 vertices 282624 triangles; per cell [61440, 61440, 73728, 73728, 73728, 73728, 73728, 73728]
+sum of the area bounds: 42306731176495501570930128
+vertices distinct modulo the period: true
+CERTIFIED: the statements of Mesh.Certified hold; S <= 5.288341397062
+below target 5.2883414
+exit code 0
+
+$ lake env lean --run Replay.lean ../mesh/wp-mesh-5.json 5.28834139
+139848 vertices 282624 triangles; per cell [61440, 61440, 73728, 73728, 73728, 73728, 73728, 73728]
+sum of the area bounds: 42306731176495501570930128
+vertices distinct modulo the period: true
+REJECTED: target not met (5.28834139)
+exit code 1
+
+$ lake env lean --run Replay.lean ../mesh/wp-mesh-3.json
+8472 vertices 17664 triangles; per cell [3840, 3840, 4608, 4608, 4608, 4608, 4608, 4608]
+sum of the area bounds: 42307018003808979652849284
+vertices distinct modulo the period: true
+CERTIFIED: the statements of Mesh.Certified hold; S <= 5.288377250477
+exit code 0

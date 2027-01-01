@@ -1,0 +1,12 @@
+$ lake env lean Audit.lean
+'Kelvin.Mesh.check_sound' depends on axioms: [propext, Quot.sound]
+'Kelvin.Mesh.distinctCheck_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kelvin.wp_tested' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Kelvin.wp_certified' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Kelvin.wp_vertices_distinct' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Kelvin.wp_size' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Kelvin.wp_sum' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Kelvin.wp_bound' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Kelvin.wp_bound_sharp' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Kelvin.weaire_phelan_mesh' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Kelvin.wp_controls' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]

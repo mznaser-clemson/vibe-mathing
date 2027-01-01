@@ -1,0 +1,2 @@
+# Keep bytes as committed, so the SHA-256 lists stay valid on Windows.
+* -text

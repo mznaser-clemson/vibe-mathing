@@ -1,0 +1,21 @@
+Nine files written from ../mesh/wp-mesh-3.json with the changes of ../mesh/controls.py.
+Verdict of ../mesh/wp-check.py (python) and of Replay.lean (lean) on each file.
+
+0-unchanged    python accepted
+1-vertex-step  python rejected: volume not 1
+2-vertex-half  python rejected: tetrahedron not positive
+3-removed      python rejected: open edge
+4-duplicated   python rejected: edge used twice
+5-label        python rejected: open edge
+6-swapped      python rejected: tetrahedron not positive
+7-shift        python rejected: open edge
+8-unit         python rejected: volume not 1
+0-unchanged    lean   CERTIFIED: the statements of Mesh.Certified hold; S <= 5.288377250477
+1-vertex-step  lean   REJECTED: volume not 1 (cell 0)
+2-vertex-half  lean   REJECTED: tetrahedron not positive
+3-removed      lean   REJECTED: open edge (cell 0)
+4-duplicated   lean   REJECTED: edge used twice (cell 0)
+5-label        lean   REJECTED: open edge (cell 5)
+6-swapped      lean   REJECTED: tetrahedron not positive
+7-shift        lean   REJECTED: open edge (cell 0)
+8-unit         lean   REJECTED: volume not 1 (cell 0)

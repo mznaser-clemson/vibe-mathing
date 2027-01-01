@@ -1,0 +1,26 @@
+Two false statements that Lean must refuse (files not part of the package).
+
+--- NegSum.lean
+import Kelvin.Mesh.WeairePhelan
+open Kelvin
+-- Control: the sum changed by one. This file must NOT compile.
+example : (wp.check wpRoots && decide (wpRoots.sum = 42306731176495501570930129)) = true := by
+  native_decide
+--- output
+NegSum.lean:5:2: error: tactic 'native_decide' evaluated that the proposition
+  (wp.check wpRoots && decide (wpRoots.sum = 42306731176495501570930129)) = true
+is false
+exit code 1
+
+--- NegBound.lean
+import Kelvin.Mesh.WeairePhelan
+open Kelvin
+-- Control: the bound lowered by one unit in the last digit. This file must NOT compile.
+example : wpRoots.sum * 10 ^ 12 ≤ 5288341397061 * (8 * scale) := by
+  rw [wp_sum]
+  decide
+--- output
+NegBound.lean:6:2: error: tactic 'decide' proved that the proposition
+  42306731176495501570930128 * 10 ^ 12 ≤ 5288341397061 * (8 * scale)
+is false
+exit code 1
