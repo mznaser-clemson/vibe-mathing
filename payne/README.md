@@ -15,8 +15,9 @@ lambda_3(Omega) <= Lambda_2(Omega)   for every nonempty open planar set of finit
 The inequality is strict on connected sets, and the proof also describes the cases of
 equality on disconnected sets. Even indices from four on stay open.
 
-> Status: the data files, the programs and the Lean files of the proof. The manuscript is
-> not included yet.
+> Preprint (1 January 2027): [`paper/Payne_preprint_2027-01-01.pdf`](paper/Payne_preprint_2027-01-01.pdf).
+> It is the manuscript that this README and the READMEs of the two folders refer to. Its Appendix
+> (Section A4) lists the files of this folder and the commands that repeat each check.
 
 ## Results and how each is checked
 
@@ -83,7 +84,8 @@ what they compute from them.
 
 ## Files
 
-`SHA256SUMS.txt` lists the SHA-256 of the 145 files in the two folders. To compare:
+`SHA256SUMS.txt` lists the SHA-256 of the 145 files in the two folders. The preprint in `paper/` is
+not in this list. To compare:
 
 ```text
 sha256sum -c SHA256SUMS.txt
@@ -92,8 +94,10 @@ sha256sum -c SHA256SUMS.txt
 ## How this was made
 
 The programs, the data files and the Lean files were written with AI models (Claude and GPT)
-under the author's direction. The manuscript will describe their roles.
+under the author's direction. The preprint describes their roles in its Declaration of
+generative AI use.
 
 ## License
 
-The files are released under the Apache License 2.0. See [`LICENSE`](../LICENSE).
+The files are released under the Apache License 2.0. See [`LICENSE`](../LICENSE). The preprint in
+`paper/` is not covered by this license, and its copyright stays with the author.

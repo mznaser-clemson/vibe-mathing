@@ -9,7 +9,7 @@ This page is about mathematics done in free time using AI agents and LLMs (a com
 | Problem | Result | How it is checked | Where |
 |---|---|---|---|
 | Kelvin's partition problem | `5.164472 < S* <= 5.288341397062`. The problem stays open. | Exact certificates and Python programs for three bounds. Lean 4 proves the four integer statements of the certificate behind the upper bound; the step from these statements to the theorem is a written proof. | [`kelvin/`](kelvin/README.md) |
-| Payne's buckling comparison at index two | `lambda_3 <= Lambda_2` on every nonempty open planar set of finite area, with strict inequality on connected sets. Even indices from four on stay open. | Data files and Python programs (floating point with proved rounding bounds, rational numbers, ball arithmetic) for the two theorems that are proved with a computer. Lean 4 proves the finite statements behind one of them; the step from these statements to the theorem is a written proof. | [`payne/`](payne/README.md) |
+| Payne's buckling comparison at index two | `lambda_3 <= Lambda_2` on every nonempty open planar set of finite area, with strict inequality on connected sets. Even indices from four on stay open. | Data files and Python programs (floating point with proved rounding bounds, rational numbers, ball arithmetic) for the two theorems that are proved with a computer. Lean 4 proves the finite statements behind one of them; the step from these statements to the theorem is a written proof. | [`payne/`](payne/README.md), [preprint](payne/paper/Payne_preprint_2027-01-01.pdf) |
 
 ## Why
 
