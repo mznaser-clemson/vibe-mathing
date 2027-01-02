@@ -16,8 +16,9 @@ The inequality is strict on connected sets, and the proof also describes the cas
 equality on disconnected sets. Even indices from four on stay open.
 
 > Preprint (1 January 2027): [`paper/Payne_preprint_2027-01-01.pdf`](paper/Payne_preprint_2027-01-01.pdf).
-> It is the manuscript that this README and the READMEs of the two folders refer to. Its Appendix
-> (Section A4) lists the files of this folder and the commands that repeat each check.
+> It is the manuscript that this README and the READMEs of the subfolders refer to. Its Appendix
+> (Section A4) lists the data files, the main programs and the commands that repeat the proof of
+> the matrix conditions. The commands for all checks are in the section "How to check" below.
 
 ## Results and how each is checked
 
@@ -69,6 +70,14 @@ sharper margin, a longer range of `d`, a sharper margin in the unbounded region)
 refuses each. `tools/agree.py` compares what Lean and Python decode from the data files and
 what they compute from them.
 
+## Numerical comparison (not part of the proof)
+
+`numerical/library_337.csv` lists the values plotted in Fig. 3 of the preprint (Section 6.4): for
+337 planar domains, the largest ratio `lambda_1(Omega; V_AB) / Lambda_2(Omega)` found over the pairs
+of centers, and `lambda_3 / Lambda_2`. The values were computed numerically and have no error
+bounds. No step of the proof uses them. The programs that computed them are not in this
+repository. See [`numerical/README.md`](numerical/README.md).
+
 ## What has to be trusted
 
 - For the Python programs: Python, the listed packages and the programs themselves. Each
@@ -84,8 +93,9 @@ what they compute from them.
 
 ## Files
 
-`SHA256SUMS.txt` lists the SHA-256 of the 145 files in the two folders. The preprint in `paper/` is
-not in this list. To compare:
+`SHA256SUMS.txt` lists the SHA-256 of the 145 files in the folders `certificate/` and `lean/`. The
+preprint in `paper/` and the table in `numerical/` are not in this list, and
+`numerical/README.md` gives the SHA-256 of the table. To compare:
 
 ```text
 sha256sum -c SHA256SUMS.txt
