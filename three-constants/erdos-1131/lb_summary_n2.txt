@@ -1,0 +1,10 @@
+n 2
+status done
+boxes 32
+seconds 0.0
+ub 4/3
+lb 99997/75000
+ub_dec 1.333333333334
+lb_dec 1.333293333333
+gap 4e-05
+c_n [1.333333333333, 1.333413333334] width 8e-05

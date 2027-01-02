@@ -1,0 +1,5 @@
+# C6 UB witness n=2 (floats proposed, exact certified)
+n 2
+nodes -1/1 1/1
+I 4/3
+# I dec (12dp ceil) 1.333333333334
