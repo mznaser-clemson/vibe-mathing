@@ -1,0 +1,86 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release), Lake version 5.0.0-6caaee8.
+Clean rebuild: the folder .lake was deleted first.  LEAN_NUM_THREADS=8.  Times of one desktop computer.
+
+$ lake build Payne        (11 s)
+✔ [2/21] Built Payne.Rat
+✔ [3/21] Built Payne.IntForm
+✔ [4/21] Built Payne.IntForm:c.o
+✔ [5/21] Built Payne.Rat:c.o
+✔ [6/21] Built Payne.Rat:dynlib
+✔ [7/21] Built Payne.IntForm:dynlib
+✔ [8/21] Built Payne.Defs
+✔ [9/21] Built Payne.Defs:c.o
+✔ [10/21] Built Payne.Defs:dynlib
+✔ [11/21] Built Payne.Check
+✔ [12/21] Built Payne.Check:c.o
+✔ [13/21] Built Payne.Check:dynlib
+✔ [14/21] Built Payne.Json
+✔ [15/21] Built Payne.Sound
+✔ [16/21] Built Payne.Sound:c.o
+✔ [17/21] Built Payne.Sound:dynlib
+✔ [18/21] Built Payne.Json:c.o
+✔ [19/21] Built Payne.Json:dynlib
+✔ [20/21] Built Payne
+Build completed successfully.
+
+$ lake build Slabs        (245 s)
+✔ [21/49] Built Payne:c.o
+✔ [22/49] Built Payne:shared
+✔ [23/49] Built Slabs.D04
+✔ [24/49] Built Slabs.D05
+✔ [25/49] Built Slabs.D06
+✔ [26/49] Built Slabs.D07
+✔ [27/49] Built Slabs.D08
+✔ [28/49] Built Slabs.D09
+✔ [29/49] Built Slabs.D10
+✔ [30/49] Built Slabs.D11
+✔ [31/49] Built Slabs.D00
+✔ [32/49] Built Slabs.D01
+✔ [33/49] Built Slabs.D02
+✔ [34/49] Built Slabs.D03
+✔ [35/49] Built Slabs.S00
+✔ [36/49] Built Slabs.S01
+✔ [37/49] Built Slabs.S02
+✔ [38/49] Built Slabs.S03
+✔ [39/49] Built Slabs.S04
+✔ [40/49] Built Slabs.S05
+✔ [41/49] Built Slabs.S06
+✔ [42/49] Built Slabs.S07
+✔ [43/49] Built Slabs.S08
+✔ [44/49] Built Slabs.S09
+✔ [45/49] Built Slabs.S10
+✔ [46/49] Built Slabs.S11
+✔ [47/49] Built Slabs.Main
+✔ [48/49] Built Slabs
+Build completed successfully.
+
+$ lake build Controls     (8 s)
+✔ [48/49] Built Controls
+Build completed successfully.
+
+$ lake build payne_dump   (2 s)
+✔ [35/56] Built Slabs.D09:c.o
+✔ [36/56] Built Slabs.D10:c.o
+✔ [37/56] Built Slabs.D11:c.o
+✔ [38/56] Built Slabs.D03:c.o
+✔ [39/56] Built Slabs.D04:c.o
+✔ [40/56] Built Slabs.D05:c.o
+✔ [41/56] Built Slabs.D06:c.o
+✔ [42/56] Built Slabs.D07:c.o
+✔ [43/56] Built Slabs.D08:c.o
+✔ [44/56] Built Slabs.D00:c.o
+✔ [45/56] Built Slabs.D01:c.o
+✔ [46/56] Built Slabs.D02:c.o
+✔ [47/56] Built Payne.Json:c.o
+✔ [48/56] Built Slabs.Data
+✔ [49/56] Built Dump
+✔ [50/56] Built Payne.Rat:c.o
+✔ [51/56] Built Payne.IntForm:c.o
+✔ [52/56] Built Payne.Defs:c.o
+✔ [53/56] Built Payne.Check:c.o
+✔ [54/56] Built Slabs.Data:c.o
+✔ [55/56] Built Dump:c.o
+✔ [56/56] Built payne_dump
+Build completed successfully.
+
+The command `lake build` alone builds Payne, Slabs and Controls.

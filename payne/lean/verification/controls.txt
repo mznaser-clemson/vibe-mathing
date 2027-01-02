@@ -1,0 +1,29 @@
+Ten controls (Controls.lean): altered inputs that the test rejects.  Each is a theorem that Lean
+evaluates with `native_decide`; the build succeeds only if every altered input is rejected.
+
+ 1 control_no_multipliers     the hints without the multipliers
+ 2 control_margin             the margin 2^-2 - 12 * 2^-40 in place of 2^-38
+ 3 control_coefficient        one coefficient of S00 changed (parity and edge values still hold)
+ 4 control_parity             one coefficient changed without its mirror image
+ 5 control_interval           the first file claimed for a longer interval of d
+ 6 control_wall               one coefficient of a11 changed: the mediator test rejects
+ 7 control_far                the unbounded region without multipliers, and with the larger margin
+ 8 control_chain              the intervals do not join to [0, 51/16]; not to [0, 25/8] without one file
+ 9 control_zero_box           the box with coordinates 0/0 (found by the referee of the statement)
+10 control_zero_denominator   a coefficient 0/0 (found by the referee of the statement)
+
+$ lake build Controls
+✔ [48/49] Built Controls
+Build completed successfully.
+
+$ lake build Audit   (lines of the controls)
+info: .\.\.\.\Audit.lean:50:0: 'Payne.Data.control_no_multipliers' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+info: .\.\.\.\Audit.lean:51:0: 'Payne.Data.control_margin' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+info: .\.\.\.\Audit.lean:52:0: 'Payne.Data.control_coefficient' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+info: .\.\.\.\Audit.lean:53:0: 'Payne.Data.control_parity' depends on axioms: [propext, Lean.ofReduceBool]
+info: .\.\.\.\Audit.lean:54:0: 'Payne.Data.control_interval' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+info: .\.\.\.\Audit.lean:55:0: 'Payne.Data.control_wall' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+info: .\.\.\.\Audit.lean:56:0: 'Payne.Data.control_far' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+info: .\.\.\.\Audit.lean:57:0: 'Payne.Data.control_chain' depends on axioms: [propext, Lean.ofReduceBool]
+info: .\.\.\.\Audit.lean:58:0: 'Payne.Data.control_zero_box' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+info: .\.\.\.\Audit.lean:59:0: 'Payne.Data.control_zero_denominator' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]

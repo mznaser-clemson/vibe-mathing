@@ -1,0 +1,20 @@
+$ .lake/build/bin/payne_dump check 0
+(8 s)
+file 0: check = true
+$ .lake/build/bin/payne_dump check 11
+(65 s)
+file 11: check = true
+
+$ .lake/build/bin/payne_dump stats   (first lines)
+file 0 start 80 boxes 80 matrices 17396 wall_boxes 27 wall_a11 313078398475/135394549039104
+file 1 start 88 boxes 88 matrices 19240 wall_boxes 28 wall_a11 200046233059/135394549039104
+file 2 start 96 boxes 102 matrices 22488 wall_boxes 30 wall_a11 877754725126817/727881095634223104
+file 3 start 96 boxes 115 matrices 25956 wall_boxes 24 wall_a11 9022039/80530636800
+file 4 start 96 boxes 148 matrices 32860 wall_boxes 15 wall_a11 332814824903/311711546474496
+file 5 start 104 boxes 181 matrices 40016 wall_boxes 12 wall_a11 175736452121/155855773237248
+file 6 start 104 boxes 219 matrices 48596 wall_boxes 14 wall_a11 4131916849/3972844748800
+file 7 start 135 boxes 287 matrices 63128 wall_boxes 19 wall_a11 3196472117981/3240245734670336
+file 8 start 126 boxes 311 matrices 68324 wall_boxes 21 wall_a11 856832849/751619276800
+file 9 start 126 boxes 345 matrices 75940 wall_boxes 18 wall_a11 2122721281413479/1859698237573693440
+file 10 start 126 boxes 422 matrices 91772 wall_boxes 18 wall_a11 71562068172587/280709167935651840
+file 11 start 135 boxes 540 matrices 118444 wall_boxes 22 wall_a11 3411095913572579/8408063246220656640

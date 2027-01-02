@@ -1,0 +1,41 @@
+$ lake build payne_dump
+$ python -B tools/agree.py ../certificate
+decoding  AGREE  68272 numbers in 12 files; text sha256 05c0f288a097c64e (Python) 05c0f288a097c64e (Lean)
+boxes     AGREE  12 files; smallest control value of a11 equal as exact fractions
+  file  1  start  80  boxes  80  matrices  17396  strip boxes 27  a11 >= 2.312e-03
+  file  2  start  88  boxes  88  matrices  19240  strip boxes 28  a11 >= 1.478e-03
+  file  3  start  96  boxes 102  matrices  22488  strip boxes 30  a11 >= 1.206e-03
+  file  4  start  96  boxes 115  matrices  25956  strip boxes 24  a11 >= 1.120e-04
+  file  5  start  96  boxes 148  matrices  32860  strip boxes 15  a11 >= 1.068e-03
+  file  6  start 104  boxes 181  matrices  40016  strip boxes 12  a11 >= 1.128e-03
+  file  7  start 104  boxes 219  matrices  48596  strip boxes 14  a11 >= 1.040e-03
+  file  8  start 135  boxes 287  matrices  63128  strip boxes 19  a11 >= 9.865e-04
+  file  9  start 126  boxes 311  matrices  68324  strip boxes 21  a11 >= 1.140e-03
+  file 10  start 126  boxes 345  matrices  75940  strip boxes 18  a11 >= 1.141e-03
+  file 11  start 126  boxes 422  matrices  91772  strip boxes 18  a11 >= 2.549e-04
+  file 12  start 135  boxes 540  matrices 118444  strip boxes 22  a11 >= 4.057e-04
+far       AGREE  144 entries
+nets      AGREE  71136 entries of control matrices; file 1 box 0: 2 nets; file 1 box 47: 2 nets; file 6 box 3: 2 nets; file 6 box 7: 2 nets; file 12 box 0: 2 nets; file 12 box 7: 2 nets
+RESULT: ALL AGREE  (14 s)
+exit code 0
+
+Control: the same comparison after one number on the Python side of each comparison was changed.
+$ python -B tools/agree.py ../certificate control
+decoding  DIFFER  68272 numbers in 12 files; text sha256 eeeb30cb09db7063 (Python) 05c0f288a097c64e (Lean)
+boxes     DIFFER  12 files; smallest control value of a11 equal as exact fractions
+  file  1  start  80  boxes  80  matrices  17396  strip boxes 27  a11 >= 2.312e-03
+  file  2  start  88  boxes  88  matrices  19240  strip boxes 28  a11 >= 1.478e-03
+  file  3  start  96  boxes 102  matrices  22488  strip boxes 30  a11 >= 1.206e-03
+  file  4  start  96  boxes 115  matrices  25956  strip boxes 24  a11 >= 1.120e-04
+  file  5  start  96  boxes 148  matrices  32860  strip boxes 15  a11 >= 1.068e-03
+  file  6  start 104  boxes 181  matrices  40016  strip boxes 12  a11 >= 1.128e-03
+  file  7  start 104  boxes 219  matrices  48596  strip boxes 14  a11 >= 1.040e-03
+  file  8  start 135  boxes 287  matrices  63128  strip boxes 19  a11 >= 9.865e-04
+  file  9  start 126  boxes 311  matrices  68324  strip boxes 21  a11 >= 1.140e-03
+  file 10  start 126  boxes 345  matrices  75940  strip boxes 18  a11 >= 1.141e-03
+  file 11  start 126  boxes 422  matrices  91772  strip boxes 18  a11 >= 2.549e-04
+  file 12  start 135  boxes 540  matrices 118444  strip boxes 22  a11 >= 4.057e-04
+far       DIFFER  144 entries
+nets      DIFFER  71136 entries of control matrices; file 1 box 0: 2 nets; file 1 box 47: 2 nets; file 6 box 3: 2 nets; file 6 box 7: 2 nets; file 12 box 0: 2 nets; file 12 box 7: 2 nets
+CONTROL: all four comparisons report DIFFER, as they must
+exit code 1

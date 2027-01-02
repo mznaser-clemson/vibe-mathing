@@ -1,0 +1,28 @@
+Run of all Python programs from a clean copy of this folder (Python 3.11, one desktop computer, up to 8 processes).
+The last column is the time of each program.
+
+$ python -B run_all.py
+hashes of 27 files agree
+ok   ivcheck.py run slabs\s_0.0000_0.50 12 of 12  14 s
+ok   exactcheck.py slabs\s_0.0000_0.500 12 of 12  126 s
+ok   verify_b.py chain                  1 of 1  1 s
+ok   verify_b.py slab 0                 1 of 1  12 s
+ok   verify_b.py slab 1                 1 of 1  10 s
+ok   verify_b.py slab 2                 1 of 1  10 s
+ok   verify_b.py slab 3                 1 of 1  11 s
+ok   verify_b.py slab 4                 1 of 1  12 s
+ok   verify_b.py slab 5                 1 of 1  13 s
+ok   verify_b.py slab 6                 1 of 1  15 s
+ok   verify_b.py slab 7                 1 of 1  18 s
+ok   verify_b.py slab 8                 1 of 1  20 s
+ok   verify_b.py slab 9                 1 of 1  21 s
+ok   verify_b.py slab 10                1 of 1  24 s
+ok   verify_b.py slab 11                1 of 1  29 s
+ok   endcheck.py END_eps0.8.npz         1 of 1  1 s
+ok   endcheck2.py END_eps0.8.npz        1 of 1  1 s
+ok   endcheck_blind.py END_eps0.8.npz   1 of 1  2 s
+ok   endcheck_fresh/endcheck.py         1 of 1  1 s
+ok   endcheck_fresh/symbolic.py         1 of 1  9 s
+ok   endtest.py poles                   3 of 3  6 s
+ALL CHECKS PASSED
+exit code 0, 356 s in total

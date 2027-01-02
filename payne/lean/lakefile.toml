@@ -1,0 +1,23 @@
+name = "payne"
+version = "0.1.0"
+defaultTargets = ["Payne", "Slabs", "Controls"]
+
+[[lean_lib]]
+name = "Payne"
+precompileModules = true
+
+[[lean_lib]]
+name = "Slabs"
+
+[[lean_lib]]
+name = "Controls"
+
+[[lean_lib]]
+name = "Refused"
+
+[[lean_lib]]
+name = "Audit"
+
+[[lean_exe]]
+name = "payne_dump"
+root = "Dump"

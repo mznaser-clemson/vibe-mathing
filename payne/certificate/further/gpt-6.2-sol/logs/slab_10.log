@@ -1,0 +1,33 @@
+slab far exact PSD margin > 0.166, numerical witness 0.1702314834808524
+wall 20 320 pending 4
+rigorous slab wall 36 576 area 37/128
+matrix 20 3220 pending 118
+matrix 40 7716 pending 113
+matrix 60 11928 pending 105
+matrix 80 16412 pending 100
+matrix 100 20844 pending 95
+matrix 120 25244 pending 93
+matrix 140 29896 pending 91
+matrix 160 34296 pending 89
+matrix 180 38696 pending 84
+matrix 200 42992 pending 79
+matrix 220 47392 pending 77
+matrix 240 51604 pending 72
+matrix 260 56088 pending 70
+matrix 280 60488 pending 68
+matrix 300 64784 pending 63
+matrix 320 69184 pending 61
+matrix 340 73584 pending 56
+matrix 360 77880 pending 54
+matrix 380 82280 pending 46
+matrix 400 86932 pending 44
+matrix 420 91332 pending 39
+matrix 440 95680 pending 34
+matrix 460 100080 pending 29
+matrix 480 104596 pending 27
+matrix 500 108996 pending 25
+matrix 520 113208 pending 17
+matrix 540 117608 pending 12
+matrix 560 122008 pending 10
+rigorous slab matrix 579 126000 area 4551/128
+DONE s_3.0000_3.0625.npz exit clean, seconds 474

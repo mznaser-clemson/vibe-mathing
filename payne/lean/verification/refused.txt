@@ -1,0 +1,20 @@
+Three false statements that Lean must refuse (Refused.lean, not a default target).
+The build has to fail with three errors.  (The line `trace:` with the command line of the compiler is left out.)
+
+$ lake build Refused
+✖ [48/49] Building Refused
+error: .\.\.\.\Refused.lean:11:72: tactic 'native_decide' evaluated that the proposition
+  slab00.checkWith (2 ^ 38) hints00 = true
+is false
+error: .\.\.\.\Refused.lean:14:54: tactic 'native_decide' evaluated that the proposition
+  Joined slabs 0 { num := 51, den := 16 }
+is false
+error: .\.\.\.\Refused.lean:17:57: tactic 'native_decide' evaluated that the proposition
+  farB (2 ^ 38) farMult = true
+is false
+error: Lean exited with code 1
+Some required builds logged failures:
+- Refused
+error: build failed
+
+exit code 1
